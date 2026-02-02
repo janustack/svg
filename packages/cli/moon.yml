@@ -1,0 +1,18 @@
+# https://moonrepo.dev/docs/config/project
+$schema: ../../.moon/cache/schemas/project.json
+
+language: typescript
+layer: library
+
+project:
+  name: svgx
+  description: SVG CLI
+
+tasks:
+  build:
+    command: bun scripts/build.ts
+    inputs:
+      - src/**/*
+      - scripts/build.ts
+    outputs:
+      - dist

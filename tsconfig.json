@@ -1,0 +1,14 @@
+{
+	"extends": "./tsconfig.base.json",
+	"references": [
+		{
+			"path": "packages/cli"
+		},
+		{
+			"path": "packages/components"
+		},
+		{
+			"path": "packages/optimize"
+		}
+	]
+}

@@ -1,0 +1,8 @@
+{
+	"name": "@janustack/svg-optimizer",
+	"exports": {
+		".": "./src/bun.ts",
+		"./browser": "./src/browser.ts"
+	},
+	"version": "0.1.0"
+}

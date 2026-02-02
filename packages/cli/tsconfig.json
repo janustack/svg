@@ -1,0 +1,10 @@
+{
+	"compilerOptions": {
+		"paths": {
+			"@janustack/svg-optimizer": ["../optimizer/src/bun.ts"],
+			":*": ["./src/*.ts"]
+		}
+	},
+	"extends": "../../tsconfig.base.json",
+	"include": ["src/**/*", "tests/**/*"],
+}

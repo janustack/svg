@@ -1,0 +1,43 @@
+{
+	"author": "Andrew Christian Young (https://andrewcwhy.me/)",
+	"dependencies": {
+		"@janustack/sax": "workspace:*",
+		"css-select": "^6.0.0",
+		"css-tree": "^3.1.0",
+		"css-what": "^7.0.0",
+		"csso": "^5.0.5"
+	},
+	"description": "SVG Optimizer is a Bun library for optimizing vector images.",
+	"devDependencies": {
+		"@types/css-tree": "^2.3.11",
+		"@types/csso": "^5.0.4",
+		"@types/pngjs": "^6.0.5",
+		"@types/sax": "^1.2.7",
+		"@types/tar-stream": "^3.1.4",
+		"bun-plugin-dtsx": "^0.9.9",
+		"pixelmatch": "^7.1.0",
+		"playwright": "1.57.0",
+		"pngjs": "^7.0.0",
+		"tar-stream": "^3.1.7"
+	},
+	"exports": {
+		".": {
+			"import": "./dist/bun.js",
+			"types": "./dist/bun.d.ts"
+		},
+		"./browser": {
+			"import": "./dist/browser.js",
+			"types": "./dist/browser.d.ts"
+		}
+	},
+	"files": [
+		"dist"
+	],
+	"license": "MIT",
+	"name": "@janustack/svg-optimizer",
+	"publishConfig": {
+		"access": "public"
+	},
+	"type": "module",
+	"version": "0.1.0"
+}

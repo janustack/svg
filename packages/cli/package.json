@@ -1,0 +1,31 @@
+{
+	"name": "@janustack/svg-cli",
+	"version": "0.1.0",
+	"author": "Andrew Christian Young (https://andrewcwhy.me/)",
+	"repository": "https://github.com/janustack/svg/packages/cli",
+	"dependencies": {
+		"@janustack/svg-optimizer": "workspace:*",
+		"commander": "^14.0.2"
+	},
+	"bin": {
+		"svgx": "./bin/svgx"
+	},
+	"description": "A CLI tool for OSVG",
+	"files": [
+		"bin",
+		"scripts/post-install.js"
+	],
+	"keywords": [
+		"cli",
+		"janustack",
+		"svg"
+	],
+	"license": "MIT",
+	"publishConfig": {
+		"access": "public"
+	},
+	"scripts": {
+		"postinstall": "bun scripts/post-install.js"
+	},
+	"type": "module"
+}
